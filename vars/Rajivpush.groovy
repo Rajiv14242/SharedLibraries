@@ -1,6 +1,6 @@
 def call(){
             stage('Docker push'){
-            steps{
+
                 dir('Java Pipeline Project') {
 
                      withCredentials([usernamePassword(credentialsId: 'rajiv9087', passwordVariable: 'dockerPassword', usernameVariable: 'dockerUsername')]) {
@@ -10,5 +10,5 @@ def call(){
                    
                 }
             }
-        }
+        
 }
