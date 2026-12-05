@@ -1,4 +1,4 @@
-def sun(){
+def call(){
             stage('Docker push'){
             steps{
                 dir('Java Pipeline Project') {
